@@ -1,0 +1,376 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Aiub CSE\\ZeroHunger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|e:\\aiub cse\\zerohunger\\zerohunger.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|solutionrelative:zerohunger.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|e:\\aiub cse\\zerohunger\\zerohunger.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|solutionrelative:zerohunger.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|e:\\aiub cse\\zerohunger\\zerohunger.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|solutionrelative:zerohunger.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|e:\\aiub cse\\zerohunger\\zerohunger.api\\controllers\\collectrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|solutionrelative:zerohunger.api\\controllers\\collectrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.bll\\services\\collectrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|solutionrelative:zerohunger.bll\\services\\collectrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\repositories\\collectrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\repositories\\collectrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|e:\\aiub cse\\zerohunger\\zerohunger.api\\controllers\\distributionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|solutionrelative:zerohunger.api\\controllers\\distributionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.bll\\services\\distributionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|solutionrelative:zerohunger.bll\\services\\distributionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\repositories\\distributionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\repositories\\distributionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|e:\\aiub cse\\zerohunger\\zerohunger.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|solutionrelative:zerohunger.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.bll\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|solutionrelative:zerohunger.bll\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|e:\\aiub cse\\zerohunger\\zerohunger.api\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|solutionrelative:zerohunger.api\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.bll\\services\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|solutionrelative:zerohunger.bll\\services\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\repositories\\restaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\repositories\\restaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|e:\\aiub cse\\zerohunger\\zerohunger.api\\zerohunger.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{14661360-B82B-D456-2356-E5FBFD347EF7}|ZeroHunger.API\\ZeroHunger.API.csproj|solutionrelative:zerohunger.api\\zerohunger.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\models\\collectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\models\\collectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6848F696-8FA4-0C20-982F-78D4EC7C909E}|ZeroHunger.BLL\\ZeroHunger.BLL.csproj|solutionrelative:zerohunger.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\models\\zerohungerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\models\\zerohungerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\zerohunger.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\zerohunger.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|e:\\aiub cse\\zerohunger\\zerohunger.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E2A267-4F61-D7E4-7412-A5F1F08F8D2B}|ZeroHunger.DAL\\ZeroHunger.DAL.csproj|solutionrelative:zerohunger.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ZeroHunger.API\\appsettings.json",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\appsettings.json",
+              "RelativeToolTip": "ZeroHunger.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-20T16:08:18.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Program.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.API\\Program.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Program.cs",
+              "RelativeToolTip": "ZeroHunger.API\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:13:17.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CollectRequestsController.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Controllers\\CollectRequestsController.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.API\\Controllers\\CollectRequestsController.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Controllers\\CollectRequestsController.cs",
+              "RelativeToolTip": "ZeroHunger.API\\Controllers\\CollectRequestsController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:59:59.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ZeroHunger.API\\appsettings.Development.json",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\appsettings.Development.json",
+              "RelativeToolTip": "ZeroHunger.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-20T16:08:22.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DistributionRepository.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Repositories\\DistributionRepository.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\Repositories\\DistributionRepository.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Repositories\\DistributionRepository.cs",
+              "RelativeToolTip": "ZeroHunger.DAL\\Repositories\\DistributionRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:33:00.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "ZeroHunger.DAL\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T17:58:28.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DistributionService.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Services\\DistributionService.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.BLL\\Services\\DistributionService.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Services\\DistributionService.cs",
+              "RelativeToolTip": "ZeroHunger.BLL\\Services\\DistributionService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvx8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:33:46.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DistributionsController.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Controllers\\DistributionsController.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.API\\Controllers\\DistributionsController.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Controllers\\DistributionsController.cs",
+              "RelativeToolTip": "ZeroHunger.API\\Controllers\\DistributionsController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:34:45.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CollectRequestRepository.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Repositories\\CollectRequestRepository.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\Repositories\\CollectRequestRepository.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Repositories\\CollectRequestRepository.cs",
+              "RelativeToolTip": "ZeroHunger.DAL\\Repositories\\CollectRequestRepository.cs",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAYwMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:56:38.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CollectRequestService.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Services\\CollectRequestService.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.BLL\\Services\\CollectRequestService.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Services\\CollectRequestService.cs",
+              "RelativeToolTip": "ZeroHunger.BLL\\Services\\CollectRequestService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:57:56.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.BLL\\Services\\EmployeeService.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "ZeroHunger.BLL\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAywBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T17:59:10.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "ZeroHunger.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T18:00:31.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RestaurantsController.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Controllers\\RestaurantsController.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.API\\Controllers\\RestaurantsController.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\Controllers\\RestaurantsController.cs",
+              "RelativeToolTip": "ZeroHunger.API\\Controllers\\RestaurantsController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAswE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:33:50.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RestaurantService.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Services\\RestaurantService.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.BLL\\Services\\RestaurantService.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Services\\RestaurantService.cs",
+              "RelativeToolTip": "ZeroHunger.BLL\\Services\\RestaurantService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:32:01.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RestaurantRepository.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Repositories\\RestaurantRepository.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\Repositories\\RestaurantRepository.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Repositories\\RestaurantRepository.cs",
+              "RelativeToolTip": "ZeroHunger.DAL\\Repositories\\RestaurantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:29:48.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ZeroHunger.API.csproj",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\ZeroHunger.API.csproj",
+              "RelativeDocumentMoniker": "ZeroHunger.API\\ZeroHunger.API.csproj",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.API\\ZeroHunger.API.csproj",
+              "RelativeToolTip": "ZeroHunger.API\\ZeroHunger.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-20T15:39:27.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CollectRequest.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Models\\CollectRequest.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\Models\\CollectRequest.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Models\\CollectRequest.cs",
+              "RelativeToolTip": "ZeroHunger.DAL\\Models\\CollectRequest.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:23:16.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Models\\Restaurant.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\Models\\Restaurant.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Models\\Restaurant.cs",
+              "RelativeToolTip": "ZeroHunger.DAL\\Models\\Restaurant.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:18:52.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.BLL\\Class1.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.BLL\\Class1.cs",
+              "RelativeToolTip": "ZeroHunger.BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T15:39:51.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ZeroHungerDbContext.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Models\\ZeroHungerDbContext.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\Models\\ZeroHungerDbContext.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Models\\ZeroHungerDbContext.cs",
+              "RelativeToolTip": "ZeroHunger.DAL\\Models\\ZeroHungerDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T16:04:34.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ZeroHunger.DAL.csproj",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\ZeroHunger.DAL.csproj",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\ZeroHunger.DAL.csproj",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\ZeroHunger.DAL.csproj",
+              "RelativeToolTip": "ZeroHunger.DAL\\ZeroHunger.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-20T15:44:16.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "ZeroHunger.DAL\\Class1.cs",
+              "ToolTip": "E:\\Aiub CSE\\ZeroHunger\\ZeroHunger.DAL\\Class1.cs",
+              "RelativeToolTip": "ZeroHunger.DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T15:39:17.189Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

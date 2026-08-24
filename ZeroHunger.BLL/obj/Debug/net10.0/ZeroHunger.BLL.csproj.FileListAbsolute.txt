@@ -1,0 +1,15 @@
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\bin\Debug\net10.0\ZeroHunger.BLL.deps.json
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\bin\Debug\net10.0\ZeroHunger.BLL.dll
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\bin\Debug\net10.0\ZeroHunger.BLL.pdb
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\bin\Debug\net10.0\ZeroHunger.DAL.dll
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\bin\Debug\net10.0\ZeroHunger.DAL.pdb
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ZeroHunger.BLL.csproj.AssemblyReference.cache
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ZeroHunger.BLL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ZeroHunger.BLL.AssemblyInfoInputs.cache
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ZeroHunger.BLL.AssemblyInfo.cs
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ZeroHunger.BLL.csproj.CoreCompileInputs.cache
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ZeroHung.45ACF78F.Up2Date
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ZeroHunger.BLL.dll
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\refint\ZeroHunger.BLL.dll
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ZeroHunger.BLL.pdb
+E:\Aiub CSE\ZeroHunger\ZeroHunger.BLL\obj\Debug\net10.0\ref\ZeroHunger.BLL.dll

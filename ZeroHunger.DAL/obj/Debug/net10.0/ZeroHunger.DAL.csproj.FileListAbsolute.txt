@@ -1,0 +1,14 @@
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\bin\Debug\net10.0\ZeroHunger.DAL.deps.json
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\bin\Debug\net10.0\ZeroHunger.DAL.runtimeconfig.json
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\bin\Debug\net10.0\ZeroHunger.DAL.dll
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\bin\Debug\net10.0\ZeroHunger.DAL.pdb
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ZeroHunger.DAL.csproj.AssemblyReference.cache
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ZeroHunger.DAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ZeroHunger.DAL.AssemblyInfoInputs.cache
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ZeroHunger.DAL.AssemblyInfo.cs
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ZeroHunger.DAL.csproj.CoreCompileInputs.cache
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ZeroHunger.DAL.dll
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\refint\ZeroHunger.DAL.dll
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ZeroHunger.DAL.pdb
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ZeroHunger.DAL.genruntimeconfig.cache
+E:\Aiub CSE\ZeroHunger\ZeroHunger.DAL\obj\Debug\net10.0\ref\ZeroHunger.DAL.dll

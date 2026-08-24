@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ZeroHunger.API/ZeroHunger.API.csproj" />
+  <Project Path="ZeroHunger.BLL/ZeroHunger.BLL.csproj" />
+  <Project Path="ZeroHunger.DAL/ZeroHunger.DAL.csproj" />
+</Solution>
